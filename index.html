@@ -1,0 +1,360 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Agency | Explore More</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css">
+</head>
+
+<body class="bg-white">
+
+    <!-- ================= NAVBAR ================= -->
+
+    <nav class="absolute top-0 left-0 w-full z-50">
+
+        <div class="flex justify-between items-center lg:w-8/12 w-10/12 mx-auto py-7 text-white">
+
+            <!-- Logo -->
+            <div class="flex items-center gap-3 text-xl md:text-3xl font-bold">
+                <i id="menuBtn" class="fa-solid fa-bars md:hidden cursor-pointer text-xl"></i>
+                <p>LOGO</p>
+            </div>
+
+            <!-- Desktop Menu -->
+            <div class="hidden md:block">
+                <div class="flex items-center lg:gap-10 gap-5 text-lg">
+
+                    <a href="#home"
+                        class="relative cursor-pointer after:content-[''] after:absolute after:-bottom-2 after:left-0 after:w-0 after:h-[2px] after:bg-green-500 hover:after:w-full after:transition-all after:duration-500 hover:text-green-500">
+                        Home
+                    </a>
+
+                    <a href="#about"
+                        class="relative cursor-pointer after:content-[''] after:absolute after:-bottom-2 after:left-0 after:w-0 after:h-[2px] after:bg-green-500 hover:after:w-full after:transition-all after:duration-500 hover:text-green-500">
+                        About
+                    </a>
+
+                    <a href="#destination"
+                        class="relative cursor-pointer after:content-[''] after:absolute after:-bottom-2 after:left-0 after:w-0 after:h-[2px] after:bg-green-500 hover:after:w-full after:transition-all after:duration-500 hover:text-green-500">
+                        Destination
+                    </a>
+
+                    <a href="#contact"
+                        class="relative cursor-pointer after:content-[''] after:absolute after:-bottom-2 after:left-0 after:w-0 after:h-[2px] after:bg-green-500 hover:after:w-full after:transition-all after:duration-500 hover:text-green-500">
+                        Contact
+                    </a>
+
+                </div>
+            </div>
+
+            <!-- Cart & Profile -->
+            <div class="flex items-center lg:gap-5 gap-4 text-xl">
+
+                <div class="flex items-center gap-2 hover:text-green-500 cursor-pointer">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <p class="lg:block hidden text-base">Cart</p>
+                </div>
+
+                <div class="flex items-center gap-2 hover:text-green-500 cursor-pointer">
+                    <i class="fa-solid fa-user"></i>
+                    <p class="lg:block hidden text-base">Profile</p>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobileMenu"
+            class="hidden absolute top-full left-0 w-full bg-white text-black shadow-xl md:hidden">
+
+            <div class="flex flex-col gap-5 p-6 text-lg font-medium">
+
+                <a href="#home" class="hover:text-green-500">Home</a>
+                <a href="#about" class="hover:text-green-500">About</a>
+                <a href="#destination" class="hover:text-green-500">Destination</a>
+                <a href="#contact" class="hover:text-green-500">Contact</a>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+    <!-- ================= HERO SECTION ================= -->
+
+    <section id="home" class="relative h-screen w-full overflow-hidden">
+
+        <!-- Background Image -->
+        <img src="./assets/hero-bg.avif"
+            alt="Travel Background"
+            class="absolute inset-0 w-full h-full object-cover object-center">
+
+        <!-- Overlay -->
+        <div class="absolute inset-0 bg-black/45"></div>
+
+        <!-- Hero Content -->
+        <div class="relative z-10 flex flex-col justify-center items-center h-full w-full text-white px-5">
+
+            <h1 class="text-4xl md:text-6xl lg:text-7xl max-w-3xl text-center font-bold leading-tight">
+
+                <span class="text-green-500">Always Make</span>
+                Your Next
+                <span class="text-green-500">Tour Plan</span>
+
+            </h1>
+
+            <p class="text-sm md:text-base max-w-xl text-center text-gray-300 mt-6 leading-7">
+
+                Discover beautiful destinations, explore amazing places
+                and create unforgettable memories with your next adventure.
+
+            </p>
+
+            <!-- Explore Button -->
+            <a href="#destination"
+                class="relative flex justify-center items-center group w-52 h-16 overflow-hidden rounded-full border-2 border-green-500 mt-10 cursor-pointer">
+
+                <span
+                    class="absolute z-10 text-white text-lg font-semibold group-hover:text-white transition-colors duration-500">
+                    Explore More
+                </span>
+
+                <div
+                    class="absolute top-full left-0 w-52 h-52 bg-green-500 rounded-full group-hover:top-0 transition-all duration-700">
+                </div>
+
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= ABOUT SECTION ================= -->
+
+    <section id="about" class="w-10/12 mx-auto py-20">
+
+        <div class="text-center mb-12">
+
+            <p class="text-green-500 font-semibold tracking-widest uppercase">
+                Explore The World
+            </p>
+
+            <h2 class="text-3xl md:text-5xl font-bold mt-3">
+                Discover Your Next Adventure
+            </h2>
+
+            <p class="text-gray-500 max-w-2xl mx-auto mt-5 leading-7">
+                Travel is more than visiting places. It is about
+                discovering new cultures, enjoying nature and
+                creating memories that last forever.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= DESTINATION SECTION ================= -->
+
+    <section id="destination" class="bg-gray-50 py-20">
+
+        <div class="w-10/12 mx-auto">
+
+            <!-- Section Heading -->
+            <div class="text-center mb-14">
+
+                <p class="text-green-500 font-semibold tracking-widest uppercase">
+                    Popular Places
+                </p>
+
+                <h2 class="text-3xl md:text-5xl font-bold mt-3">
+                    Popular Destinations
+                </h2>
+
+                <p class="text-gray-500 mt-4">
+                    Find your perfect destination for your next journey.
+                </p>
+
+            </div>
+
+
+            <!-- Destination Cards -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+
+
+                <!-- CARD 01 -->
+                <div class="group">
+
+                    <div class="overflow-hidden rounded-3xl">
+
+                        <img src="./assets/card-1.avif"
+                            alt="Destination 01"
+                            class="w-full h-72 object-cover rounded-3xl group-hover:scale-110 transition-transform duration-700">
+
+                    </div>
+
+                    <div
+                        class="w-10/12 mx-auto bg-green-500 text-white px-6 py-6 -mt-14 relative z-10 rounded-3xl text-center shadow-xl">
+
+                        <h3 class="text-2xl font-semibold">
+                            Destination 01
+                        </h3>
+
+                        <p class="text-sm mt-3 leading-6">
+                            Explore beautiful places and enjoy
+                            your next unforgettable adventure.
+                        </p>
+
+                        <a href="#contact"
+                            class="inline-block mt-4 font-semibold border-b border-white hover:text-gray-200">
+                            Explore Now
+                            <i class="fa-solid fa-arrow-right ml-1"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- CARD 02 -->
+                <div class="group">
+
+                    <div class="overflow-hidden rounded-3xl">
+
+                        <img src="./assets/card-2.avif"
+                            alt="Destination 02"
+                            class="w-full h-72 object-cover rounded-3xl group-hover:scale-110 transition-transform duration-700">
+
+                    </div>
+
+                    <div
+                        class="w-10/12 mx-auto bg-green-500 text-white px-6 py-6 -mt-14 relative z-10 rounded-3xl text-center shadow-xl">
+
+                        <h3 class="text-2xl font-semibold">
+                            Destination 02
+                        </h3>
+
+                        <p class="text-sm mt-3 leading-6">
+                            Discover new cultures and experience
+                            amazing moments with your loved ones.
+                        </p>
+
+                        <a href="#contact"
+                            class="inline-block mt-4 font-semibold border-b border-white hover:text-gray-200">
+                            Explore Now
+                            <i class="fa-solid fa-arrow-right ml-1"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- CARD 03 -->
+                <div class="group">
+
+                    <div class="overflow-hidden rounded-3xl">
+
+                        <img src="./assets/card-3.jpeg"
+                            alt="Destination 03"
+                            class="w-full h-72 object-cover rounded-3xl group-hover:scale-110 transition-transform duration-700">
+
+                    </div>
+
+                    <div
+                        class="w-10/12 mx-auto bg-green-500 text-white px-6 py-6 -mt-14 relative z-10 rounded-3xl text-center shadow-xl">
+
+                        <h3 class="text-2xl font-semibold">
+                            Destination 03
+                        </h3>
+
+                        <p class="text-sm mt-3 leading-6">
+                            Enjoy breathtaking views and make
+                            every moment of your journey special.
+                        </p>
+
+                        <a href="#contact"
+                            class="inline-block mt-4 font-semibold border-b border-white hover:text-gray-200">
+                            Explore Now
+                            <i class="fa-solid fa-arrow-right ml-1 group-hover:-rotate-30"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= CONTACT SECTION ================= -->
+
+    <section id="contact" class="py-20 bg-gray-900 text-white">
+
+        <div class="w-10/12 mx-auto text-center">
+
+            <p class="text-green-500 font-semibold tracking-widest uppercase">
+                Let's Travel Together
+            </p>
+
+            <h2 class="text-3xl md:text-5xl font-bold mt-4">
+                Ready For Your Next Journey?
+            </h2>
+
+            <p class="text-gray-400 mt-5 max-w-xl mx-auto">
+                Start planning your next adventure and discover
+                the beauty of the world with us.
+            </p>
+
+            <a href="mailto:info@example.com"
+                class="inline-block mt-8 bg-green-500 px-8 py-4 rounded-full font-semibold hover:bg-green-600 transition-colors duration-300">
+                Contact Us
+                <i class="fa-solid fa-arrow-right ml-2"></i>
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="bg-black text-white py-8">
+
+        <div class="w-10/12 mx-auto flex flex-col md:flex-row justify-between items-center gap-5">
+
+            <h2 class="text-2xl font-bold">
+                LOGO
+            </h2>
+
+            <p class="text-gray-400 text-sm text-center">
+                © 2026 Travel Agency. All Rights Reserved.
+            </p>
+
+            <div class="flex gap-5 text-xl">
+
+                <i class="fa-brands fa-facebook hover:text-green-500 cursor-pointer"></i>
+                <i class="fa-brands fa-instagram hover:text-green-500 cursor-pointer"></i>
+                <i class="fa-brands fa-twitter hover:text-green-500 cursor-pointer"></i>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>
